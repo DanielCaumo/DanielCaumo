@@ -72,9 +72,8 @@ I also enjoy learning languages and exchanging ideas with people from different 
 
 I'm always open to meaningful conversations, exchanging ideas and exploring interesting projects.
 
-- **LinkedIn:** [https://www.linkedin.com/in/danielcaumo/]
-- **Portfolio:** [Your Portfolio URL]
-- **Email:** [dancaumo@gmail.com]
+- **LinkedIn:** https://www.linkedin.com/in/danielcaumo
+- **Email:** dancaumo@gmail.com
 
 ---
 
